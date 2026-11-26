@@ -46,3 +46,5 @@ htmlcov/
 # Environment
 .env
 .env.local
+
+gitpulse_dev.db

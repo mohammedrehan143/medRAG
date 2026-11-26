@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏥 Advanced Medical RAG System
 
 A production-grade RAG (Retrieval-Augmented Generation) system for medical professionals and students. Combines real PubMed research with patient data management. **100% local - no API keys needed!**
@@ -452,3 +453,6 @@ For issues or questions:
 ---
 
 **Built with ❤️ for medical professionals and students**
+=======
+# medRAG
+>>>>>>> 9df7577007b8c24a2596fd9516e54ce003b32503
